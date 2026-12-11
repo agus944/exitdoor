@@ -11,6 +11,8 @@ no transactions, no seeds — ever.
 **Live app:** https://exitdoor.vercel.app
 **Repository:** https://github.com/agus944/exitdoor
 
+**Demo video:** https://youtu.be/ZVRhPMzOe2c
+
 ![Landing](docs/screenshots/01-landing.png)
 
 ## The problem, with live numbers (11 Dec 2026)

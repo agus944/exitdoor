@@ -1,7 +1,7 @@
 # Superteam Earn submission — Long Tail (Trading & Financial Markets)
 
 > Field-by-field, siap copy. Listing HUMAN_ONLY — Agusti yang submit sendiri.
-> Satu-satunya yang masih kosong: link video. Jangan submit sebelum link video diisi.
+> Semua field sudah terisi, termasuk link video.
 
 ## Track
 
@@ -41,7 +41,7 @@ https://github.com/agus944/exitdoor
 
 ## Demo video (≤3 min, YouTube/Loom/X)
 
-[KOSONG — isi setelah video diunggah. File lokal: docs/exitdoor-demo.mp4, 91 detik]
+https://youtu.be/ZVRhPMzOe2c
 
 ## Team
 
