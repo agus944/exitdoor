@@ -8,6 +8,9 @@ Built new during the Superteam Earn × CoinGecko **“Long Tail”** hackathon
 [CoinGecko](https://www.coingecko.com). Read-only: no wallet connect, no signing,
 no transactions, no seeds — ever.
 
+**Live app:** https://exitdoor.vercel.app
+**Repository:** https://github.com/agus944/exitdoor
+
 ![Landing](docs/screenshots/01-landing.png)
 
 ## The problem, with live numbers (11 Dec 2026)
