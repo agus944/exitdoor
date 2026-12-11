@@ -16,7 +16,7 @@ const PORT = Number(process.env.PORT || 4173);
 const TYPES = { '.html':'text/html; charset=utf-8', '.css':'text/css', '.js':'text/javascript', '.svg':'image/svg+xml', '.png':'image/png', '.ico':'image/x-icon' };
 const json = (res, status, body) => { res.writeHead(status, { 'content-type':'application/json; charset=utf-8', 'cache-control':'no-store', 'x-content-type-options':'nosniff' }); res.end(JSON.stringify(body)); };
 
-export const server = createServer(async (req, res) => {
+export const handler = async (req, res) => {
   const url = new URL(req.url, 'http://localhost');
   try {
     if (url.pathname === '/api/health') return json(res, 200, { ok:true, tool:'ExitDoor', node:process.version,
@@ -39,6 +39,7 @@ export const server = createServer(async (req, res) => {
     if (e.code === 'ENOENT') return json(res, 404, { error:'not found' });
     console.error(e); return json(res, 500, { error:'server error — see server log' });
   }
-});
+};
+export const server = createServer(handler);
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1])
   server.listen(PORT, () => console.log(`ExitDoor → http://localhost:${PORT}  (read-only · ${cgConfig().mode})`));

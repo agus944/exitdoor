@@ -124,6 +124,8 @@ An offline synthetic sample exists for UI testing only — banner-labelled
 
 ```
 server.mjs          zero-dep Node HTTP server, .env loader, JSON API
+api/*.mjs           Vercel Function entry points reusing the same handler
+vercel.json         static public/ output + function duration
 lib/core.mjs        pure math, pool screen, risk flags, verdicts (unit-tested)
 lib/providers.mjs   CoinGecko / GeckoTerminal / Solana RPC, cache + backoff
 lib/analyze.mjs     report assembly, examples, synthetic sample
