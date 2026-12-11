@@ -1,0 +1,14 @@
+{
+  "name": "exitdoor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Can you actually sell it? Position exit & liquidity reality checker for long-tail Solana tokens. CoinGecko data + Solana mainnet reads, zero dependencies, read-only.",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "license": "MIT"
+}

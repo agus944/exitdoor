@@ -1,0 +1,25 @@
+
+> exitdoor@0.1.0 smoke
+> node scripts/smoke.mjs
+
+
+== BONK — long-tail meme  HTTP 200  2026-12-11T03:57:32.654Z
+CoinGecko: CoinGecko keyless public listed=true price=0.00000186 mcap=163971419.01770762 vol24=14405208.02482623 SOL=57.84
+Pools: GeckoTerminal public API (CoinGecko onchain product) found=40 credibleShown=10 error=- rejected=22
+Deepest: Bonk / USDC on Meteora reserve=$188091 vol24=$145959
+Solana: mint=true decimals=5 supply=87994253901690.61 mintAuth=false freezeAuth=false slot=480059463 largest=unavailable (public RPC)
+Exit $25000: TIGHT SQUEEZE proceeds=$19710.88 (78.84% of mark) impact=21.00% clips=14
+
+== JUP — liquid Solana DeFi  HTTP 200  2026-12-11T03:57:39.882Z
+CoinGecko: CoinGecko keyless public listed=true price=0.192135 mcap=637818175.292669 vol24=36882700.58407492 SOL=57.84
+Pools: GeckoTerminal public API (CoinGecko onchain product) found=40 credibleShown=10 error=- rejected=3
+Deepest: JUP / SOL on Meteora reserve=$1338557 vol24=$684948
+Solana: mint=true decimals=6 supply=6861485326.979501 mintAuth=false freezeAuth=false slot=480059470 largest=unavailable (public RPC)
+Exit $25000: NARROW DOOR proceeds=$24041.70 (96.17% of mark) impact=3.60% clips=2
+
+== USDC — pool-screen stress test  HTTP 200  2026-12-11T03:57:41.701Z
+CoinGecko: CoinGecko keyless public listed=true price=0.99968 mcap=69617998043.39278 vol24=12804340990.40667 SOL=57.84
+Pools: GeckoTerminal public API (CoinGecko onchain product) found=40 credibleShown=1 error=- rejected=39
+Deepest: SOL / USDC on Orca reserve=$14133396 vol24=$64513956
+Solana: mint=true decimals=6 supply=8413405778.459418 mintAuth=true freezeAuth=true slot=480059506 largest=unavailable (public RPC)
+Exit $250000: NARROW DOOR proceeds=$240874.83 (96.35% of mark) impact=3.42% clips=2
